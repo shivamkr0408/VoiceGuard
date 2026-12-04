@@ -50,6 +50,8 @@ queries after one pass. Unique `(call_id, policy_version)` writes, input
 fingerprints, and transactional checkpoints provide idempotent effects.
 Workers and queue size are configurable; SQLite's serialized writer and
 single-host CPU are scale limits.
+<img width="1890" height="1069" alt="architecture" src="https://github.com/user-attachments/assets/abcb3b63-3b28-4d00-a906-f5a49c97f781" />
+
 
 ## 5. Invariants, Concurrency & Edge Conditions
 
