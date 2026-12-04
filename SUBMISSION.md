@@ -35,6 +35,8 @@ evidence spans, and layer trace. The terminal run prints a Rich summary.
 
 <img width="776" height="472" alt="image" src="https://github.com/user-attachments/assets/b6a03d55-a76a-47f9-b9bf-fa081c162318" />
 
+<img width="818" height="478" alt="image" src="https://github.com/user-attachments/assets/8272770b-75ff-4104-89a0-860693e6b59a" />
+
 
 
 
