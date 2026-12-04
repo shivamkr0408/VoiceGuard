@@ -27,6 +27,8 @@ generalization.
 The Streamlit dashboard presents recent findings, rule/severity counts, a
 review queue, policy version, and call drill-down with escaped transcript text,
 evidence spans, and layer trace. The terminal run prints a Rich summary.
+![Uploading image.png…]()
+
 
 ## 4. System Architecture & Technical Approach
 
