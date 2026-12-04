@@ -97,6 +97,9 @@ production accuracy is unmeasured. From a fresh local clone,
 `mingw32-make run` took 113.49 s, within the 180 s target. The Docker image built
 from the clone and its default `docker run` completed successfully in 100.77 s.
 
+<img width="1936" height="1329" alt="benchmarks" src="https://github.com/user-attachments/assets/1b881369-8db8-4c03-874c-6e5f30bcbc2e" />
+
+
 ## 7. Trade-offs & Scalability
 
 cProfile measured normalization, regex substitutions, and repeated rule
