@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Tooling caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+.benchmarks/
+htmlcov/
+.coverage
+
+# Generated data & audit outputs
+data/**/*.jsonl
+data/**/*.json
+data/**/*.parquet
+data/**/*.db
+data/**/*.sqlite3
+data/run/
+data/outputs/
+reports/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
